@@ -1251,5 +1251,6 @@
   {"totSellamnt":116731227000,"returnValue":"success","drwNoDate":"2026-11-14","firstWinamnt":3103164459,"firstAccumamnt":27928480131,"firstPrzwnerCo":9,"drwNo":1250,"drwtNo1":1,"drwtNo2":5,"drwtNo3":18,"drwtNo4":23,"drwtNo5":27,"drwtNo6":28,"bnusNo":8},
   {"totSellamnt":116992886000,"returnValue":"success","drwNoDate":"2026-11-21","firstWinamnt":2068843286,"firstAccumamnt":28963806004,"firstPrzwnerCo":14,"drwNo":1251,"drwtNo1":14,"drwtNo2":18,"drwtNo3":19,"drwtNo4":29,"drwtNo5":40,"drwtNo6":45,"bnusNo":1},
   {"totSellamnt":118670143000,"returnValue":"success","drwNoDate":"2026-11-28","firstWinamnt":1759099758,"firstAccumamnt":28145596128,"firstPrzwnerCo":16,"drwNo":1252,"drwtNo1":9,"drwtNo2":19,"drwtNo3":23,"drwtNo4":28,"drwtNo5":33,"drwtNo6":44,"bnusNo":43},
-  {"totSellamnt":115131506000,"returnValue":"success","drwNoDate":"2026-12-05","firstWinamnt":1681434985,"firstAccumamnt":26902959760,"firstPrzwnerCo":16,"drwNo":1253,"drwtNo1":6,"drwtNo2":12,"drwtNo3":16,"drwtNo4":20,"drwtNo5":32,"drwtNo6":41,"bnusNo":18}
+  {"totSellamnt":115131506000,"returnValue":"success","drwNoDate":"2026-12-05","firstWinamnt":1681434985,"firstAccumamnt":26902959760,"firstPrzwnerCo":16,"drwNo":1253,"drwtNo1":6,"drwtNo2":12,"drwtNo3":16,"drwtNo4":20,"drwtNo5":32,"drwtNo6":41,"bnusNo":18},
+  {"totSellamnt":118150581000,"returnValue":"success","drwNoDate":"2026-12-12","firstWinamnt":1465062394,"firstAccumamnt":29301247880,"firstPrzwnerCo":20,"drwNo":1254,"drwtNo1":24,"drwtNo2":33,"drwtNo3":36,"drwtNo4":39,"drwtNo5":41,"drwtNo6":43,"bnusNo":23}
 ]
